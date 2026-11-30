@@ -26,7 +26,7 @@ export function doyleConfiguration(raw, code) {
   if(!DOYLE_PROFILES.includes(code) || raw.schoolProfileID!==`doyle.prek-${code.toLowerCase()}` || raw.scheduleName!==`Doyle PreK ${code}`) throw Error('Invalid Doyle classroom schedule.');
   return normalize(parseNativeV2(raw).configuration);
 }
-export const SNAPSHOT_SCHOOLS=Object.freeze({doyle:'Doyle School',woodville:'Woodville School',ferryway:'Ferryway School',walton:'Walton School',wshs:'Winter Springs High School'});
+export const SNAPSHOT_SCHOOLS=Object.freeze({rmhs:'Reading Memorial High School',doyle:'Doyle School',woodville:'Woodville School',ferryway:'Ferryway School',walton:'Walton School',wshs:'Winter Springs High School'});
 export const DOYLE_CHOICES=DOYLE_PROFILES.map(code=>({code,label:`Doyle PreK ${code}`,schoolProfileID:`doyle.prek-${code.toLowerCase()}`,file:`prek-${code.toLowerCase()}.json`}));
 export function schoolLinkSelection(search) {
  const params=new URLSearchParams(search),school=params.get('school');if(!Object.hasOwn(SNAPSHOT_SCHOOLS,school))return null;

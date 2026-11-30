@@ -53,7 +53,7 @@ export function validatePortableShared(raw) {
   for(const p of d.periodDefinitions) {if(typeof p.kind==='string' && !['academic','lunch','advisory','flex','passing','other'].includes(p.kind))throw new UnsupportedSnapshot(`Snapshot period kind “${p.kind}” is not supported.`);text(p.id,'period ID',200);text(p.displayName,'period name');requireValue(['academic','lunch','advisory','flex','passing','other'].includes(p.kind) && typeof p.acceptsPersonalAssignment==='boolean','Invalid snapshot period definition.');periods.set(p.id,p);}
   const validateRows=rows=>{
     list(rows,'template periods');unique(rows,'template item');requireValue(rows.length>0,'A snapshot template is empty.');
-    for(const p of rows) {text(p.id,'template item ID',200);requireValue(periods.has(p.periodID) && time(p.start) && time(p.end) && p.start<p.end,'Invalid snapshot template period or timing.');if(d.id==='wshs' && p.displayName!=null)text(p.displayName,'template activity name',100);}
+    for(const p of rows) {text(p.id,'template item ID',200);requireValue(periods.has(p.periodID) && time(p.start) && time(p.end) && p.start<p.end,'Invalid snapshot template period or timing.');if((d.id==='wshs' || d.id.startsWith('rmhs.')) && p.displayName!=null)text(p.displayName,'template activity name',100);}
   };
   list(d.scheduleTemplates,'templates');unique(d.scheduleTemplates,'template');requireValue(d.scheduleTemplates.length>0,'Snapshot needs templates.');
   const templates=new Set(d.scheduleTemplates.map(t=>t.id));
@@ -61,6 +61,10 @@ export function validatePortableShared(raw) {
     text(t.id,'template ID',200);text(t.displayName,'template name');validateRows(t.periods);
     if(t.periodsByEffectiveDate!=null) {requireValue(object(t.periodsByEffectiveDate),'Invalid template revisions.');for(const [key,rows] of Object.entries(t.periodsByEffectiveDate)){requireValue(date(key),'Invalid template revision date.');validateRows(rows);}}
     if(t.unconfirmedEndFrom!=null)requireValue(date(t.unconfirmedEndFrom),'Invalid unconfirmed-end date.');
+  }
+  if(d.id.startsWith('rmhs.'))for(const t of d.scheduleTemplates)if(t.rmhsLunchPeriod!=null){
+    requireValue(['C','D','E'].includes(t.rmhsLunchPeriod) && /-lunch[123]$/.test(t.id),'Invalid Reading lunch template.');
+    for(const n of [1,2,3])requireValue(templates.has(t.id.replace(/-lunch[123]$/,`-lunch${n}`)),'Missing Reading lunch variant.');
   }
   const r=d.calendarRule;if(object(r) && r.mode!=null && !['weekdayCycle','explicitDates'].includes(r.mode))throw new UnsupportedSnapshot(`Snapshot calendar mode “${r.mode}” is not supported.`);requireValue(object(r) && ['weekdayCycle','explicitDates'].includes(r.mode ?? 'weekdayCycle'),'Invalid snapshot calendar rule.');
   if(d.id==='wshs') {
@@ -121,6 +125,7 @@ export function validatePortableShared(raw) {
       requireValue(periods.get(period)?.acceptsPersonalAssignment && object(a),'Unknown or nonassignable snapshot period.');
       text(a.title,'assignment title',100);text(a.room,'assignment room',100,false);text(a.block,'assignment block',200);
       if(a.lunch!=null)requireValue(lunches.has(a.lunch),'Invalid lunch selection.');
+      if(d.id.startsWith('rmhs.') && a.lunch!=null)requireValue(day==='all' && ['C','D','E'].includes(period) && ['L1','L2','L3'].includes(a.lunch),'Invalid Reading lunch selection.');
       if(d.id==='wshs' && a.lunch!=null)requireValue(['P5','P6'].includes(period) && ['L1','L2'].includes(a.lunch),'Invalid WSHS lunch selection.');
     }
   }
@@ -158,7 +163,7 @@ export function validatePortableConfig(config) {
   }
 }
 const weekday=key=>new Date(`${key}T12:00Z`).getUTCDay()+1;
-export function portableDay(d,key,corrections=[]) {
+export function portableDay(d,key,corrections=[],assignments={}) {
   const r=d.calendarRule,c=d.cycle,wd=weekday(key);
   let e=d.calendarExceptions[key];
   if(d.id==='wshs') {
@@ -178,7 +183,12 @@ export function portableDay(d,key,corrections=[]) {
   }
   day=e?.cycleDayID || day;
   const template=e?.kind==='scheduleUnavailable'?'':e?.templateID || (r.cycleDayTemplateIDs ?? {})[day] || (r.weekdayTemplateIDs ?? {})[wd] || r.defaultTemplateID;
-  return {day,dayLabel:c.dayDisplayNames?.[day] || day,schedule:template,note:e?.note};
+  let resolved=template;
+  if(d.id.startsWith('rmhs.')) {
+    const period=d.scheduleTemplates.find(t=>t.id===template)?.rmhsLunchPeriod;
+    if(period)resolved=template.replace(/-lunch[123]$/,`-lunch${(assignments.all?.[period]?.lunch || 'L1').slice(1)}`);
+  }
+  return {day,dayLabel:c.dayDisplayNames?.[day] || day,schedule:resolved,note:e?.note};
 }
 // Subtract owner windows from classroom events, retaining source identity and
 // all original classroom rows separately. This is the native primary projection.
@@ -200,7 +210,7 @@ export function profileOwnerEvents(raw,key,day,at,templateID='profile-personal',
   }).filter(e=>e.startAt<e.endAt).sort((a,b)=>a.startAt-b.startAt);
 }
 export function portableTimeline(config,key,at) {
-  const raw=config.portable.shared,d=raw.schoolDefinitionSnapshot,day=portableDay(d,key,raw.calendarCorrections);
+  const raw=config.portable.shared,d=raw.schoolDefinitionSnapshot,day=portableDay(d,key,raw.calendarCorrections,raw.assignments);
   const result={key,timeZone:d.timeZoneIdentifier,day,status:'scheduled',events:[],passing:[],classroom:[],contextualStaff:[],points:[]};
   if(!day && d.id==='walton.math-interventionist' && d.calendarExceptions[key]?.kind!=='noSchool')return {...result,status:'unavailable'};
   if(!day)return {...result,status:d.calendarExceptions[key]?.kind==='noSchool'?'no-school':[1,7].includes(weekday(key))?'weekend':'no-school'};
@@ -216,7 +226,7 @@ export function portableTimeline(config,key,at) {
   const event=(item,layer,a={},suffix='',extra={})=>{
     const p=period(item.periodID),local=edits('period',p.id),source={schoolID:d.id,layer,dayID:day.day,templateID:template.id,itemID:item.id,periodID:item.periodID};
     const o=raw.activityNameOverrides?.find(o=>Object.entries(source).every(([k,v])=>o.source[k]===v));
-    const title=local?.title || o?.title || (d.id==='wshs'?item.displayName:undefined) || a.title?.trim() || p.displayName;
+    const title=local?.title || o?.title || (d.id==='wshs' || d.id.startsWith('rmhs.')?item.displayName:undefined) || a.title?.trim() || p.displayName;
     return {id:`${layer}:${item.id}${suffix}`,sourceID:item.id,periodID:p.id,kind:p.kind,label:p.displayName,sourcePeriodLabel:p.displayName,labelRole:p.acceptsPersonalAssignment?'structure':'activity',blockID:a.block || null,blockName:a.block || null,title,room:local?.room ?? a.room ?? '',startAt:at(item.start),endAt:at(item.end),activitySource:source,...(d.id==='wshs'?{bellAlertEligible:p.id!=='break'}:{}),...extra};
   };
   const revision=Object.keys(template.periodsByEffectiveDate ?? {}).filter(date=>date<=key).sort().at(-1);
@@ -226,7 +236,7 @@ export function portableTimeline(config,key,at) {
     if(d.activityLayers?.suppressedClassroomDates[item.periodID]?.includes(key))continue;
     const p=period(item.periodID),a=raw.assignments[day.day]?.[p.id] || {};
     if(p.kind==='passing') {result.passing.push({startAt:at(item.start),endAt:at(item.end),source:'snapshot-passing'});continue;}
-    const rule=(d.lunchRules ?? []).find(r=>r.periodID===p.id && (d.id!=='wshs' || r.templateID==null || r.templateID===template.id));
+    const rule=(d.id.startsWith('rmhs.')?[]:(d.lunchRules ?? [])).find(r=>r.periodID===p.id && (d.id!=='wshs' || r.templateID==null || r.templateID===template.id));
     const lunchID=d.id==='wshs' && rule?effectiveWSHSLunch(raw,rule.periodID,key):a.lunch;
     const lunch=lunchID==='NO_LUNCH'?null:rule?.options.find(o=>o.id===lunchID);
     if(d.id==='wshs' && lunch?.classTimes) {

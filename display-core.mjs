@@ -184,7 +184,7 @@ export function rotationFor(v,key) {
   return r.labels[((r.labels.findIndex(d=>d.id===r.seedDayId)+count)%r.labels.length+r.labels.length)%r.labels.length];
 }
 export function schoolDay(v,key) {
-  if(v.sourceKind==='bellsync-snapshot')return portableDay(v.portable.shared.schoolDefinitionSnapshot,key,v.portable.shared.calendarCorrections);
+  if(v.sourceKind==='bellsync-snapshot')return portableDay(v.portable.shared.schoolDefinitionSnapshot,key,v.portable.shared.calendarCorrections,v.portable.shared.assignments);
   if(v.rotation.noSchoolDates.includes(key) || v.calendar?.nonStudentDays?.[key]) return null;
   if (v.calendar?.days && Object.keys(v.calendar.days).length) return v.calendar.days[key] || null;
   if ([0,6].includes(new Date(`${key}T12:00:00Z`).getUTCDay())) return null;
@@ -231,6 +231,7 @@ export function managedLunchPeriods(value) {
 }
 // WMHS split rules and the independent WSHS P5/P6 choices use profile storage.
 export function requiredLunchAssignments(value) {
+  if(value.school?.id?.startsWith('rmhs.') && value.sourceKind==='bellsync-snapshot')return ['C','D','E'].map(period=>({day:'all',period,choices:['L1','L2','L3']}));
   if(value.school?.id==='wshs' && value.sourceKind==='bellsync-snapshot') {
     const d=value.portable.shared.schoolDefinitionSnapshot;
     return ['P5','P6'].map(period=>({day:d.cycle.dayIDs[0],period,choices:['L1','L2']}));

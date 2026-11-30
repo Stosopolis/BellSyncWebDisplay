@@ -494,7 +494,7 @@ await test('dedicated bell adjustment validates range, cancels safely, and appli
 });
 await test('setup school directory offers all schools, request link, and independent setup actions',()=>{
  const a=app(),html=a.node('#app').innerHTML;
- assert.deepEqual([...html.matchAll(/data-school="([^"]+)"/g)].map(m=>m[1]).sort(),['doyle','ferryway','gms','walton','wmhs','woodville','wshs']);
+ assert.deepEqual([...html.matchAll(/data-school="([^"]+)"/g)].map(m=>m[1]).sort(),['doyle','ferryway','gms','rmhs','walton','wmhs','woodville','wshs']);
  assert.match(html,/<h2 id="school-directory-title" class="setup-heading">Choose your school<\/h2>/);
  assert.match(html,/<input id="school-search" type="search"/);
  assert.match(html,/<a href="https:\/\/bellsync.app\/request-school" target="_blank" rel="noopener noreferrer">Request your school<\/a>/);
@@ -547,5 +547,15 @@ await test('Galvin neutral Grade 5–8 choices preserve all grade-specific bells
  assert.deepEqual([...html.matchAll(/<button type="button" data-grade="([5-8])">[\s\S]*?<strong>([^<]+)<\/strong>/g)].map(m=>[m[1],m[2]]),[5,6,7,8].map(g=>[String(g),`Grade ${g}`]));assert.match(html,/Contact Support/);assert.match(html,/Choose a grade/);
  await a.node(`[data-grade="${grade}"]`).onclick();assert.match(a.markup(),/managed-editor/);assert.equal(a.snapshot(),null);a.node('#managed-editor').onsubmit({preventDefault(){}});const actual=a.run('config');
  assert.equal(actual.schoolMetadata.grade,grade);const native=schools.builtInConfiguration('gms',read('../public/builtins/gms/schedule.json'),read('../public/builtins/gms/calendar.json'),grade);assert.deepEqual(actual.templates,native.templates);assert.deepEqual(actual.schoolMetadata,native.schoolMetadata);assert.equal(a.snapshot().savedProfiles.length,1);assert.deepEqual(a.alerts,[]);}
+});
+await test('Reading selector, preview, lunch Save/Cancel and saved-profile reuse',async()=>{
+ const a=app();await a.node('[data-school="rmhs"]').onclick();await new Promise(resolve=>setImmediate(resolve));
+ assert.match(a.markup(),/Grades 9–11/);assert.match(a.markup(),/Grade 12/);
+ await a.node('[data-classroom="grades9-11"]').onclick();assert.match(a.markup(),/First Lunch initially/);
+ a.node('#builtin-use').onclick();const before=a.snapshot(),id=before.activeProfileID;a.clickEdit();
+ let select=a.node('#customize-lunch').children.find(n=>n.className==='customize-lunch-row').children[0];select.value='L2';select.onchange();a.node('#cancel').onclick();assert.deepEqual(a.snapshot(),before);
+ a.clickEdit();select=a.node('#customize-lunch').children.filter(n=>n.className==='customize-lunch-row').at(-1).children[0];select.value='L3';select.onchange();a.node('#portable-editor').onsubmit({preventDefault(){}});
+ assert.equal(a.snapshot().activeProfileID,id);assert.equal(a.snapshot().savedProfiles[0].configuration.portable.shared.assignments.all.E.lunch,'L3');
+ const reload=app(a.storage,null,'?school=rmhs&profile=grades9-11');await new Promise(resolve=>setImmediate(resolve));assert.equal(reload.snapshot().savedProfiles.length,1);assert.equal(reload.snapshot().activeProfileID,id);assert.deepEqual(reload.alerts,[]);
 });
 console.log(`\n${passed} editor routing tests passed.`);

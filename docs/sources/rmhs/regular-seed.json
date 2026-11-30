@@ -1,0 +1,845 @@
+{
+  "formatVersion": 2,
+  "createdAt": "2026-11-30T12:00:00Z",
+  "schoolProfileID": "rmhs",
+  "schoolContentVersion": "2026-2027.draft-1",
+  "scheduleName": "Reading Memorial High School \u2014 NOT FOR IMPORT",
+  "assignments": {},
+  "personalActivities": [],
+  "schoolDefinitionSnapshot": {
+    "schemaVersion": 1,
+    "id": "rmhs",
+    "displayName": "Reading Memorial High School",
+    "contentVersion": "2026-2027.draft-1",
+    "timeZoneIdentifier": "America/New_York",
+    "cycle": {
+      "kind": "sameEveryDay",
+      "dayIDs": [
+        "draft"
+      ],
+      "dayDisplayNames": {
+        "draft": "Unverified date \u2014 unavailable"
+      }
+    },
+    "calendarRule": {
+      "mode": "explicitDates",
+      "schoolWeekdays": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "calendarExceptions": {},
+    "periodDefinitions": [
+      {
+        "id": "A",
+        "displayName": "A",
+        "kind": "academic",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "B",
+        "displayName": "B",
+        "kind": "academic",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "C",
+        "displayName": "C",
+        "kind": "academic",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "D",
+        "displayName": "D",
+        "kind": "academic",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "E",
+        "displayName": "E",
+        "kind": "academic",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "F",
+        "displayName": "F",
+        "kind": "academic",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "G",
+        "displayName": "G",
+        "kind": "academic",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "Flex",
+        "displayName": "Flex",
+        "kind": "other",
+        "acceptsPersonalAssignment": false
+      },
+      {
+        "id": "lunch",
+        "displayName": "Lunch",
+        "kind": "lunch",
+        "acceptsPersonalAssignment": false
+      }
+    ],
+    "scheduleTemplates": [
+      {
+        "id": "day1-lunch1",
+        "displayName": "Day 1 \u00b7 Lunch 1",
+        "periods": [
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "11:33",
+            "end": "12:03"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "12:05",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day1-lunch2",
+        "displayName": "Day 1 \u00b7 Lunch 2",
+        "periods": [
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "E-before",
+            "periodID": "E",
+            "start": "11:33",
+            "end": "12:02"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:03",
+            "end": "12:33"
+          },
+          {
+            "id": "E-after",
+            "periodID": "E",
+            "start": "12:34",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day1-lunch3",
+        "displayName": "Day 1 \u00b7 Lunch 3",
+        "periods": [
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "11:33",
+            "end": "12:31"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:33",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day2-lunch1",
+        "displayName": "Day 2 \u00b7 Lunch 1",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "Flex",
+            "periodID": "Flex",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "11:33",
+            "end": "12:03"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "12:05",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day2-lunch2",
+        "displayName": "Day 2 \u00b7 Lunch 2",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "Flex",
+            "periodID": "Flex",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "E-before",
+            "periodID": "E",
+            "start": "11:33",
+            "end": "12:02"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:03",
+            "end": "12:33"
+          },
+          {
+            "id": "E-after",
+            "periodID": "E",
+            "start": "12:34",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day2-lunch3",
+        "displayName": "Day 2 \u00b7 Lunch 3",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "Flex",
+            "periodID": "Flex",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "11:33",
+            "end": "12:31"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:33",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day3-lunch1",
+        "displayName": "Day 3 \u00b7 Lunch 1",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "11:33",
+            "end": "12:03"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "12:05",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day3-lunch2",
+        "displayName": "Day 3 \u00b7 Lunch 2",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "E-before",
+            "periodID": "E",
+            "start": "11:33",
+            "end": "12:02"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:03",
+            "end": "12:33"
+          },
+          {
+            "id": "E-after",
+            "periodID": "E",
+            "start": "12:34",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day3-lunch3",
+        "displayName": "Day 3 \u00b7 Lunch 3",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "11:33",
+            "end": "12:31"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:33",
+            "end": "13:03"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day4-lunch1",
+        "displayName": "Day 4 \u00b7 Lunch 1",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "Flex",
+            "periodID": "Flex",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "11:33",
+            "end": "12:03"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "12:05",
+            "end": "13:03"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day4-lunch2",
+        "displayName": "Day 4 \u00b7 Lunch 2",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "Flex",
+            "periodID": "Flex",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "C-before",
+            "periodID": "C",
+            "start": "11:33",
+            "end": "12:02"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:03",
+            "end": "12:33"
+          },
+          {
+            "id": "C-after",
+            "periodID": "C",
+            "start": "12:34",
+            "end": "13:03"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day4-lunch3",
+        "displayName": "Day 4 \u00b7 Lunch 3",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "Flex",
+            "periodID": "Flex",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "11:33",
+            "end": "12:31"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:33",
+            "end": "13:03"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "G",
+            "periodID": "G",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day5-lunch1",
+        "displayName": "Day 5 \u00b7 Lunch 1",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "11:33",
+            "end": "12:03"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "12:05",
+            "end": "13:03"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day5-lunch2",
+        "displayName": "Day 5 \u00b7 Lunch 2",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "D-before",
+            "periodID": "D",
+            "start": "11:33",
+            "end": "12:02"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:03",
+            "end": "12:33"
+          },
+          {
+            "id": "D-after",
+            "periodID": "D",
+            "start": "12:34",
+            "end": "13:03"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      },
+      {
+        "id": "day5-lunch3",
+        "displayName": "Day 5 \u00b7 Lunch 3",
+        "periods": [
+          {
+            "id": "A",
+            "periodID": "A",
+            "start": "08:30",
+            "end": "09:28"
+          },
+          {
+            "id": "B",
+            "periodID": "B",
+            "start": "09:31",
+            "end": "10:29"
+          },
+          {
+            "id": "C",
+            "periodID": "C",
+            "start": "10:32",
+            "end": "11:30"
+          },
+          {
+            "id": "D",
+            "periodID": "D",
+            "start": "11:33",
+            "end": "12:31"
+          },
+          {
+            "id": "lunch",
+            "periodID": "lunch",
+            "start": "12:33",
+            "end": "13:03"
+          },
+          {
+            "id": "E",
+            "periodID": "E",
+            "start": "13:06",
+            "end": "14:04"
+          },
+          {
+            "id": "F",
+            "periodID": "F",
+            "start": "14:07",
+            "end": "15:05"
+          }
+        ]
+      }
+    ],
+    "scheduledPointEvents": []
+  }
+}

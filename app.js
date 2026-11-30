@@ -283,13 +283,13 @@ async function previewBuiltinSetup(school,choice,choices) {
   if(!isCurrent())return;
   const tz=candidate.school.timeZone,preview=schoolSchedulePreview(candidate,null,dateInZone(Date.now(),tz)),d=candidate.portable.shared.schoolDefinitionSnapshot;
   const dayLabel=t=>Object.entries(d.calendarRule.cycleDayTemplateIDs || {}).find(([,id])=>id===t.id)?.[0];
-  const options=d.scheduleTemplates.map(t=>({id:t.id,label:dayLabel(t)?d.cycle.dayDisplayNames?.[dayLabel(t)] || `Day ${dayLabel(t)}`:t.displayName || t.id}));
+  const options=d.scheduleTemplates.filter(t=>!d.id.startsWith('rmhs.') || Object.keys(d.calendarExceptions).some(k=>schoolDay(candidate,k)?.schedule===t.id)).map(t=>({id:t.id,label:dayLabel(t)?d.cycle.dayDisplayNames?.[dayLabel(t)] || `Day ${dayLabel(t)}`:t.displayName || t.id}));
   const presentation=builtinProfilePresentation(school,choice);
   const schoolName=SNAPSHOT_SCHOOLS[school];
   const scheduleLabel=choice.label.startsWith(schoolName) ? choice.label.slice(schoolName.length).trim() : choice.label;
   const previewTitle=presentation?`${presentation.grade} · ${presentation.label}`:scheduleLabel || 'Schedule preview';
   const showLunch = !existing && d.id === 'wshs';
-  modal(`<header class="modal-head"><div><p class="preview-school">${esc(schoolName)}</p><h2>${esc(previewTitle)}</h2>${existing?'<p>Saved schedule</p>':''}</div><button class="icon-button" id="close" aria-label="Close dialog">×</button></header>
+  modal(`<header class="modal-head"><div><p class="preview-school">${esc(schoolName)}</p><h2>${esc(previewTitle)}</h2>${existing?'<p>Saved schedule</p>':''}${d.id.startsWith('rmhs.')?'<p>First Lunch initially. Change C, D and E lunch in Customize Schedule → Lunch. Some special dates are unavailable.</p>':''}</div><button class="icon-button" id="close" aria-label="Close dialog">×</button></header>
     <div class="setup-preview-body">
       <label>Schedule type<select id="builtin-preview-day">${options.map(o=>option(o.id,preview.templateID,o.label)).join('')}</select></label>
       <div class="setup-preview-caption"><h3>Daily schedule</h3><time id="setup-preview-date"></time></div>

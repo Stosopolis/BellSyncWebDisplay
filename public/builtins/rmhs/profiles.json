@@ -1,0 +1,12 @@
+[
+  {
+    "code": "grades9-11",
+    "label": "Reading Memorial · Grades 9–11",
+    "schoolProfileID": "rmhs.grades9-11"
+  },
+  {
+    "code": "grade12",
+    "label": "Reading Memorial · Grade 12",
+    "schoolProfileID": "rmhs.grade12"
+  }
+]
