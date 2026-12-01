@@ -12,7 +12,10 @@ assert(files.length > 50);
 const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json')));
 assert.equal(config.outputDirectory, 'dist');
 assert.equal(config.buildCommand, 'node scripts/prepare-deployment.mjs');
-assert.equal(config.public, false);
+// Privacy comes from the output allowlist, not an unsupported deployment flag.
+assert.deepEqual(Object.keys(config).sort(), ['$schema', 'buildCommand', 'framework', 'installCommand', 'outputDirectory'].sort());
+assert.equal(config.framework, null);
+assert.equal(config.installCommand, '');
 for (const relative of files) {
   assert(!/(^|\/)(tests|fixtures|docs|scripts|\.git|node_modules)(\/|$)/.test(relative), relative);
   assert(!/\.(swift|md|py|bellsync|bellsyncdisplay)$/.test(relative), relative);

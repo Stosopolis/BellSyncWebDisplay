@@ -3,6 +3,5 @@
   "framework": null,
   "installCommand": "",
   "buildCommand": "node scripts/prepare-deployment.mjs",
-  "outputDirectory": "dist",
-  "public": false
+  "outputDirectory": "dist"
 }
