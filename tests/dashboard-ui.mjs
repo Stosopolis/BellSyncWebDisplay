@@ -162,7 +162,7 @@ test('schedule layout gives only rows a bounded shrinking scroll region',()=>{
   assert.match(css,/@media\(max-width:850px\)[^\n]*\.schedule\{height:48vh;height:48dvh;max-height:48dvh\}/);
 });
 test('live countdown ticks retain the same mounted scroller and row content',()=>{
-  const input=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/canterbury-room2-v2.json')))[0];
+  const input=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/synthetic-preschool-v2.json')))[0];
   const r=renderer(input,'2026-10-01');r.render('11:30');const region=r.scroller();region.scrollTop=640;const writes=region.writes;
   const first=r.render('11:31'),next=r.render('11:32');
   assert.strictEqual(r.scroller(),region);assert.equal(region.scrollTop,640);assert.equal(region.writes,writes);
@@ -178,7 +178,7 @@ for(const showSchedule of [true,false])test(`live header/logo remain mounted wit
  assert.notEqual(first.match(/class="clock">([^<]*)/)[1],second.match(/class="clock">([^<]*)/)[1]);
 });
 test('date changes reset the schedule region while subsequent ticks preserve it',()=>{
-  const input=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/canterbury-room2-v2.json')))[0];
+  const input=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/synthetic-preschool-v2.json')))[0];
   const r=renderer(input,'2026-10-01');const today=r.scroller();today.scrollTop=500;r.node('#next-date').onclick();
   const tomorrow=r.scroller();assert.notStrictEqual(tomorrow,today);assert.equal(tomorrow.scrollTop,0);
   tomorrow.scrollTop=200;r.render('11:31');assert.strictEqual(r.scroller(),tomorrow);assert.equal(tomorrow.scrollTop,200);
@@ -187,7 +187,7 @@ test('date changes reset the schedule region while subsequent ticks preserve it'
 for(const [name,badge,title,hidden] of [
   ['identical','Arrival','Arrival',true],
   ['case-only','LUNCH','Lunch',true],
-  ['punctuation-only','Ms. Christine Prep','Ms Christine Prep!',true],
+  ['punctuation-only','Teacher A Prep','Teacher A Prep!',true],
   ['whitespace-only','  PM   Snack ','PM Snack',true],
   ['generic lunch category','LUNCH','Lunch 3',true],
   ['A block','A','Intro',false],
@@ -209,13 +209,13 @@ test('badge-free cards reclaim the column while useful badges retain their grid'
   assert.equal(core.isRedundantScheduleBadge('L3','Lunch 3'),false);
   assert.equal(core.isRedundantScheduleBadge('Lunch','Lunch Duty'),false);
 });
-test('portable Canterbury activity and owner cards omit redundant badges without losing content',()=>{
-  const input=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/canterbury-room2-v2.json')))[0];
+test('portable Synthetic Preschool activity and owner cards omit redundant badges without losing content',()=>{
+  const input=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/synthetic-preschool-v2.json')))[0];
   const r=renderer(input,'2026-10-01'),before=r.stored(),html=r.render('13:15'),rows=cards(html);
-  for(const title of ['Arrival','Centers','Cleanup','Kidzfun','Rest','Bathroom','PM Snack','Ms. Christine Prep']) {
+  for(const title of ['Arrival','Centers','Cleanup','Enrichment','Rest','Bathroom','PM Snack','Teacher A Prep']) {
     const row=rows.find(r=>r.includes(`>${title}</strong>`));assert.ok(row,title);assert.match(row,/no-label schedule-card/);assert.ok(!row.includes('class="badge"'));assert.match(row,/<time>/);assert.match(row,/Ends /);
   }
-  const current=rows.find(r=>r.includes('row current'));assert.match(current,/Ms. Christine Prep/);assert.match(current,/class="now">NOW/);
+  const current=rows.find(r=>r.includes('row current'));assert.match(current,/Teacher A Prep/);assert.match(current,/class="now">NOW/);
   assert.ok(rows.some(r=>r.includes('row-check')));assert.deepEqual(r.stored(),before);
 });
 test('Galvin dashboard keeps useful period labels and source data unchanged',()=>{
@@ -228,7 +228,7 @@ const navigationProfiles=[
   ['WMHS imported',imported(),date],
   ['WMHS built-in',builtInConfiguration('wmhs',school,calendar),date],
   ['Galvin',builtInConfiguration('gms',read('../public/builtins/gms/schedule.json'),read('../public/builtins/gms/calendar.json'),6),'2026-09-02'],
-  ['portable Canterbury',profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/canterbury-room2-v2.json')))[0],'2026-10-01'],
+  ['portable Synthetic Preschool',profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/synthetic-preschool-v2.json')))[0],'2026-10-01'],
   ['manual',core.normalize({...copy(demo),sourceKind:'browser-local'}),date]
 ];
 for(const [name,input,today] of navigationProfiles)test(`${name} date controls browse and survive ticks without replacing the scroller`,()=>{
@@ -281,7 +281,7 @@ test('header formats the effective Day 2 and Regular with readable typography',(
 test('header preserves named rotations and no-day fallback without inventing numbers',()=>{
   assert.equal(core.headerScheduleLabel(null),'No student schedule');
   assert.equal(core.headerScheduleLabel({schedule:'regular'}),'Regular');
-  assert.equal(core.headerScheduleLabel({day:'room-2',dayLabel:'Room 2',schedule:'regular'}),'Room 2 · Regular');
+  assert.equal(core.headerScheduleLabel({day:'room-example',dayLabel:'Example Room',schedule:'regular'}),'Example Room · Regular');
   assert.equal(core.headerScheduleLabel({day:'day-2',dayLabel:'Day 2',schedule:'regular'}),'Day 2 · Regular');
 });
 test('optional progress stays compact, off by default, and hides day bar at completion',()=>{
@@ -321,7 +321,7 @@ test('native name overrides and owner-activity overrides also suppress source-na
  const raw=doyleRaw(),base=importedDoyle(raw),event=core.timelineFor(base,'2026-10-07').events.find(e=>e.periodID==='activity-7');
  raw.activityNameOverrides=[{source:event.activitySource,title:'Native custom name'}];
  const html=renderer(importedDoyle(raw),'2026-10-07').render('11:35');assert.ok(!html.includes('Fundations / Heggarty'));assert.match(html,/Native custom name/);
- const owner=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/canterbury-room2-v2.json')))[0];
+ const owner=profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/synthetic-preschool-v2.json')))[0];
  const ownerEvent=core.timelineFor(owner,'2026-10-01').events.find(e=>e.owner);
  owner.portable.edits=[{type:'personal',id:ownerEvent.sourceID,title:'Owner custom name'}];
  const row=cards(renderer(owner,'2026-10-01').render('11:35')).find(r=>r.includes('Owner custom name'));assert.ok(row);assert.ok(!row.includes('class="badge"'));
@@ -332,7 +332,7 @@ test('bathroom point reminders show one title with their semantic subtitle',()=>
  assert.equal(points.length,3);for(const row of points){assert.equal(visibleText(row).split('Bathroom').length-1,1);assert.match(row,/Point reminder · classroom activity continues/);assert.ok(!row.includes('class="badge"'));}
 });
 test('effective room overrides replace the original room in schedule and hero',()=>{
- const raw=read('./fixtures/canterbury-room2-v2.json');raw.personalActivities[0].room='OriginalRoom';
+ const raw=read('./fixtures/synthetic-preschool-v2.json');raw.personalActivities[0].room='OriginalRoom';
  const c=profiles.nativeConfigurations(profiles.inspectNativeImport(raw))[0];c.portable.edits=[{type:'personal',id:raw.personalActivities[0].id,title:'Custom activity',room:'EffectiveRoom'}];
  const html=renderer(c,'2026-10-01').render(raw.personalActivities[0].start);assert.ok(!html.includes('OriginalRoom'));assert.match(html,/<small>Room EffectiveRoom<\/small>/);assert.match(html,/class="details">Room EffectiveRoom/);
 });

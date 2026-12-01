@@ -228,31 +228,31 @@ await test('compact editor preserves FLEX identity and accessible fields, shared
   const css=fs.readFileSync(new URL('../styles.css',import.meta.url),'utf8');assert.match(css,/\.managed-classes[^}]*overflow-y:auto/);assert.match(css,/\.managed-footer[^}]*flex:0 0 auto/);assert.match(css,/\.managed-modal \.managed-assignment[^}]*grid-template-columns:minmax\(0,1fr\)/);
 });
 await test('generic native file imports without registry resources and opens safe source editor',async()=>{
-  const raw=read('./fixtures/canterbury-room2-v2.json'),a=app();let fetches=0;a.sandbox.fetch=async()=>{fetches++;throw Error('No registry available');};
-  const saved=await a.import(raw);assert.equal(fetches,0);assert.equal(saved.savedProfiles.length,1);assert.match(a.reviewMarkup,/Canterbury/);assert.ok(!a.reviewMarkup.includes('no supported web definition'));
+  const raw=read('./fixtures/synthetic-preschool-v2.json'),a=app();let fetches=0;a.sandbox.fetch=async()=>{fetches++;throw Error('No registry available');};
+  const saved=await a.import(raw);assert.equal(fetches,0);assert.equal(saved.savedProfiles.length,1);assert.match(a.reviewMarkup,/Synthetic Preschool/);assert.ok(!a.reviewMarkup.includes('no supported web definition'));
   assert.match(a.clickEdit(),/Customize Schedule/);assert.ok(!a.markup().includes('type="time"'));assert.ok(!a.markup().includes('schedule-editor'));
   const rows=a.node('#portable-fields').children.flatMap(s=>s.children.filter(n=>n.className==='customize-class-row'));
-  const centers=rows.find(r=>r.children[0].textContent==='Centers'),owner=rows.find(r=>r.children[0].textContent==='Ms. Christine Lunch');
-  centers.children[1].children[1].value='Local Centers';centers.children[2].children[1].value='Room 2';owner.children[1].children[1].value='Owner Lunch';owner.children[2].children[1].value='Staff Room';
-  const form=a.node('#portable-editor');form.elements.profileName.value='My Room 2';form.onsubmit({preventDefault(){}});assert.equal(a.node('#form-error').textContent,'');
-  const c=a.snapshot().savedProfiles[0].configuration;assert.deepEqual(c.portable.shared,raw);assert.equal(c.profileName,'My Room 2');
-  const at=time=>core.zonedTimestamp('2026-09-10',time,c.school.timeZone);assert.equal(states.scheduleSnapshot(c,at('09:00')).current.title,'Local Centers');assert.equal(states.scheduleSnapshot(c,at('09:00')).current.room,'Room 2');assert.equal(states.scheduleSnapshot(c,at('11:45')).current.title,'Owner Lunch');
-  const reload=app(a.storage);reload.clickEdit();assert.equal(reload.node('#portable-editor').elements.profileName.value,'My Room 2');assert.deepEqual(reload.snapshot().savedProfiles[0].configuration,c);
+  const centers=rows.find(r=>r.children[0].textContent==='Centers'),owner=rows.find(r=>r.children[0].textContent==='Teacher A Lunch');
+  centers.children[1].children[1].value='Local Centers';centers.children[2].children[1].value='Example Room';owner.children[1].children[1].value='Owner Lunch';owner.children[2].children[1].value='Staff Room';
+  const form=a.node('#portable-editor');form.elements.profileName.value='My Example Room';form.onsubmit({preventDefault(){}});assert.equal(a.node('#form-error').textContent,'');
+  const c=a.snapshot().savedProfiles[0].configuration;assert.deepEqual(c.portable.shared,raw);assert.equal(c.profileName,'My Example Room');
+  const at=time=>core.zonedTimestamp('2026-09-10',time,c.school.timeZone);assert.equal(states.scheduleSnapshot(c,at('09:00')).current.title,'Local Centers');assert.equal(states.scheduleSnapshot(c,at('09:00')).current.room,'Example Room');assert.equal(states.scheduleSnapshot(c,at('11:45')).current.title,'Owner Lunch');
+  const reload=app(a.storage);reload.clickEdit();assert.equal(reload.node('#portable-editor').elements.profileName.value,'My Example Room');assert.deepEqual(reload.snapshot().savedProfiles[0].configuration,c);
   const restored=profiles.importDisplayProfiles(profiles.exportProfiles(new profiles.ProfileStore(a.storage).snapshot))[0];assert.deepEqual(restored,c);
 });
 await test('generic editor Cancel and invalid names preserve stored snapshot and local edits',async()=>{
-  const raw=read('./fixtures/canterbury-room2-v2.json'),a=app();await a.import(raw);const before=a.snapshot();a.clickEdit();
+  const raw=read('./fixtures/synthetic-preschool-v2.json'),a=app();await a.import(raw);const before=a.snapshot();a.clickEdit();
   const row=a.node('#portable-fields').children[0].children.find(n=>n.className==='customize-class-row');row.children[1].children[1].value='Discard';a.node('#cancel').onclick();assert.deepEqual(a.snapshot(),before);
   a.clickEdit();a.node('#portable-fields').children[0].children.find(n=>n.className==='customize-class-row').children[1].children[1].value='';a.node('#portable-editor').onsubmit({preventDefault(){}});assert.match(a.node('#form-error').textContent,/Enter a display name/);assert.deepEqual(a.snapshot(),before);
 });
-await test('physical date-control handlers stay on frozen snapshot through Kidzfun, closure, weekend and Today',async()=>{
-  const raw=read('./fixtures/canterbury-room2-v2.json'),now=core.zonedTimestamp('2026-10-01','09:45','America/New_York'),a=app(memory(),now);await a.import(raw);const before=a.snapshot();
-  assert.match(a.node('#display').innerHTML,/id="view-date"/);assert.equal(a.run('state(Date.now()).current.title'),'Kidzfun');
-  a.node('#tomorrow-date').onclick();assert.equal(a.run('viewedDate'),'2026-10-02');assert.equal(a.run('state(Date.now()).state'),'preview');assert.ok(a.node('#display').innerHTML.includes('Kidzfun'));
+await test('physical date-control handlers stay on frozen snapshot through Enrichment, closure, weekend and Today',async()=>{
+  const raw=read('./fixtures/synthetic-preschool-v2.json'),now=core.zonedTimestamp('2026-10-01','09:45','America/New_York'),a=app(memory(),now);await a.import(raw);const before=a.snapshot();
+  assert.match(a.node('#display').innerHTML,/id="view-date"/);assert.equal(a.run('state(Date.now()).current.title'),'Enrichment');
+  a.node('#tomorrow-date').onclick();assert.equal(a.run('viewedDate'),'2026-10-02');assert.equal(a.run('state(Date.now()).state'),'preview');assert.ok(a.node('#display').innerHTML.includes('Enrichment'));
   a.node('#next-date').onclick();assert.equal(a.run('viewedDate'),'2026-10-03');assert.equal(a.run('state(Date.now()).state'),'weekend');
   a.node('#previous-date').onclick();assert.equal(a.run('viewedDate'),'2026-10-02');
   for(const [key,state] of [['2026-10-12','no-school'],['2026-09-10','preview'],['2027-01-05','preview']]) {const input=a.node('#view-date');input.value=key;input.focus();input.onchange({target:input});assert.equal(a.run('viewedDate'),key);assert.equal(a.run('state(Date.now()).state'),state);}
-  a.node('#today-date').onclick();assert.equal(a.run('viewedDate'),null);assert.equal(a.run('state(Date.now()).current.title'),'Kidzfun');assert.deepEqual(a.snapshot(),before);
+  a.node('#today-date').onclick();assert.equal(a.run('viewedDate'),null);assert.equal(a.run('state(Date.now()).current.title'),'Enrichment');assert.deepEqual(a.snapshot(),before);
 });
 const unresolvedWMHS=()=>schools.builtInConfiguration('wmhs',school,calendar);
 const resolvedWMHS=(lunch='L2')=>{const c=unresolvedWMHS();for(const rows of Object.values(c.assignments))rows['4'].lunch=lunch;return c;};
@@ -311,14 +311,14 @@ await test('partial WMHS import can intentionally resolve missing day assignment
   const a=app();a.add(c);a.run('openLunchConfiguration()');const tabs=a.node('#managed-days').children;tabs[1].onclick();const select=a.node('#managed-classes').children[0].children.flatMap(r=>r.children).find(c=>c.className==='managed-lunch').children[1];select.value='L2';select.onchange();a.node('#managed-editor').onsubmit({preventDefault(){}});assert.equal(a.node('#form-error').textContent,'');assert.equal(a.snapshot().savedProfiles[0].configuration.assignments['2']['4'].lunch,'L2');
 });
 await test('WMHS portable snapshot uses explicit lunch rules; unrelated portable schools never warn',()=>{
-  const raw=read('./fixtures/canterbury-room2-v2.json');assert.equal(core.unresolvedLunchAssignments(profiles.nativeConfigurations(profiles.inspectNativeImport(raw))[0]).length,0);
+  const raw=read('./fixtures/synthetic-preschool-v2.json');assert.equal(core.unresolvedLunchAssignments(profiles.nativeConfigurations(profiles.inspectNativeImport(raw))[0]).length,0);
   raw.schoolProfileID='wmhs';raw.schoolDefinitionSnapshot.id='wmhs';const d=raw.schoolDefinitionSnapshot;
   d.periodDefinitions.find(p=>p.id==='centers').acceptsPersonalAssignment=true;
   d.lunchRules=[{periodID:'centers',options:['L1','L2','L3'].map((id,i)=>({id,displayName:`Lunch ${i+1}`,start:'09:05',end:'09:10'}))}];
   const c=profiles.nativeConfigurations(profiles.inspectNativeImport(raw))[0],a=app();a.add(c);a.run('maybePromptLunch(store.snapshot.activeProfileID)');a.node('#choose-lunch').onclick();
   const section=a.node('#customize-lunch'),label=section.children.find(n=>n.className==='customize-lunch-row');assert(label);
   const select=label.children[0];select.value='L2';select.onchange();a.node('#portable-editor').onsubmit({preventDefault(){}});
-  assert.equal(a.snapshot().savedProfiles[0].configuration.portable.shared.assignments['room-2'].centers.lunch,'L2');
+  assert.equal(a.snapshot().savedProfiles[0].configuration.portable.shared.assignments['room-example'].centers.lunch,'L2');
   assert.equal(core.unresolvedLunchAssignments(a.snapshot().savedProfiles[0].configuration).length,0);
   assert.deepEqual(a.snapshot().savedProfiles[0].configuration.portable.shared.schoolDefinitionSnapshot,d);
 });

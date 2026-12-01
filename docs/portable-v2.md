@@ -64,7 +64,7 @@ ordinary empty time remains a neutral gap. Lunch splitting follows the native
 first rule for a period and only an exported choice; NO_LUNCH/missing stay unsplit.
 
 Template revisions select the latest effective revision on/before the requested
-date. Kidzfun requires no school-specific code: exported exception/template
+date. Enrichment requires no school-specific code: exported exception/template
 records resolve its exact dates and morning sequence. Date controls query the
 same frozen profile for previous/next date, tomorrow, selected date and Today.
 Other dates are static previews; Today uses the existing live state engine.
@@ -88,26 +88,17 @@ unsupported; no source definition is guessed. Contextual staff and purely
 contextual points are retained and exposed to the timeline API/backups, but do
 not have a separate dashboard view. Native colors are retained, not reproduced.
 
-## Native test provenance
+## Anonymous test scenarios
 
-`tests/fixtures/canterbury-room2-v2.json` was generated using the current native
-`BellSyncSharedSchedule(profile:)` exporter with the complete version
-2026-2027.3 Canterbury definition and native `ProfilePersonalActivity.seed`.
-It is a realistic native export, not Christine's device file. No device export
-was available in the repository. The fixture includes all 32 Kidzfun dates,
-closures, early closing, full classrooms, owner/staff layers and departure points.
+`tests/fixtures/synthetic-preschool-v2.json` and
+`synthetic-preschool-days.json` use fictional school/staff identities. They are
+redacted derivatives of legacy import-parity scenarios, not a current school
+export or a schedule to distribute to teachers. Existing timing, overlap,
+calendar and boundary assertions are retained to preserve regression coverage.
+No private native exporter or identifiable staff schedule belongs in this repo.
 
-`canterbury-native-days.json` records actual `ScheduleEngine.genericEvents`,
-`secondaryStaffEvents`, and `scheduledPointEvents` results for 37 representative
-dates including all Kidzfun dates, normal Tuesday/Thursday and M/W/F days, a
-closure, early closing, and the last operating day. Tests compare title, room,
-start/end, contextual staff and points against those native results.
-`canterbury-fixture-export.swift` records the read-only fixture-generation driver;
-it can be compiled alongside the six Foundation sources used by native tests.
-The expected-day file is filtered to these representative dates after generation.
-
-Additional deterministic tests cover unknown schools, snapshot precedence for
-WMHS/Galvin IDs, weekday rotation, revisions, suppression, native/local names and
-rooms, personal restrictions, explicit passing, neutral gaps, generic lunches,
-boundary completion, safe editor save/cancel, date controls, independent profiles,
-backup/reload, unsupported bundle entries, and malformed atomic rejection.
+The suites cover dated enrichment mornings, closures, early closing, owner and
+contextual staff layers, departure points, generic lunch choices, frozen
+snapshots, independent UUIDs, local edits and backup/reload preservation.
+Private native parity checks must run outside this repository and the deployment
+output, using exports obtained with the owner's authorization.

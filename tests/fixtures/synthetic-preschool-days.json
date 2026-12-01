@@ -8,7 +8,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -98,7 +98,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -126,7 +126,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -167,17 +167,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -193,7 +193,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -202,10 +202,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -296,7 +296,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -324,7 +324,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -365,17 +365,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -426,10 +426,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1789651800",
+        "id": "enrichment-primary-1789651800",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -478,7 +478,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -506,7 +506,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -547,17 +547,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -573,7 +573,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -582,10 +582,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -624,10 +624,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1789738200",
+        "id": "enrichment-primary-1789738200",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -676,7 +676,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -704,7 +704,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -745,17 +745,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -768,7 +768,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -806,10 +806,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1790861400",
+        "id": "enrichment-primary-1790861400",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -858,7 +858,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -886,7 +886,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -927,17 +927,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -953,7 +953,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -962,10 +962,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -1004,10 +1004,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1790947800",
+        "id": "enrichment-primary-1790947800",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -1056,7 +1056,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -1084,7 +1084,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -1125,17 +1125,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -1154,7 +1154,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -1192,10 +1192,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1792675800",
+        "id": "enrichment-primary-1792675800",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -1244,7 +1244,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -1272,7 +1272,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -1313,17 +1313,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -1339,7 +1339,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -1348,10 +1348,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -1390,10 +1390,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1792762200",
+        "id": "enrichment-primary-1792762200",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -1442,7 +1442,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -1470,7 +1470,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -1511,17 +1511,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -1534,7 +1534,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -1572,10 +1572,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1793889000",
+        "id": "enrichment-primary-1793889000",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -1624,7 +1624,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -1652,7 +1652,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -1693,17 +1693,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -1719,7 +1719,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -1728,10 +1728,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -1770,10 +1770,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1793975400",
+        "id": "enrichment-primary-1793975400",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -1822,7 +1822,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -1850,7 +1850,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -1891,17 +1891,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -1914,7 +1914,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -1952,10 +1952,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1795098600",
+        "id": "enrichment-primary-1795098600",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -2004,7 +2004,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -2032,7 +2032,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -2073,17 +2073,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -2099,7 +2099,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -2108,10 +2108,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -2150,10 +2150,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1795185000",
+        "id": "enrichment-primary-1795185000",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -2202,7 +2202,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -2230,7 +2230,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -2271,17 +2271,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -2383,7 +2383,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -2411,7 +2411,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -2438,17 +2438,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -2461,7 +2461,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -2499,10 +2499,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1796308200",
+        "id": "enrichment-primary-1796308200",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -2551,7 +2551,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -2579,7 +2579,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -2620,17 +2620,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -2646,7 +2646,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -2655,10 +2655,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -2697,10 +2697,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1796394600",
+        "id": "enrichment-primary-1796394600",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -2749,7 +2749,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -2777,7 +2777,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -2818,17 +2818,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -2841,7 +2841,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -2879,10 +2879,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1797517800",
+        "id": "enrichment-primary-1797517800",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -2931,7 +2931,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -2959,7 +2959,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -3000,17 +3000,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -3026,7 +3026,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -3035,10 +3035,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -3077,10 +3077,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1797604200",
+        "id": "enrichment-primary-1797604200",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -3129,7 +3129,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -3157,7 +3157,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -3198,17 +3198,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -3221,7 +3221,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -3259,10 +3259,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1799159400",
+        "id": "enrichment-primary-1799159400",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -3311,7 +3311,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -3339,7 +3339,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -3380,17 +3380,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -3406,7 +3406,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -3415,10 +3415,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -3457,10 +3457,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1799418600",
+        "id": "enrichment-primary-1799418600",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -3509,7 +3509,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -3537,7 +3537,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -3578,17 +3578,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -3601,7 +3601,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -3639,10 +3639,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1800541800",
+        "id": "enrichment-primary-1800541800",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -3691,7 +3691,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -3719,7 +3719,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -3760,17 +3760,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -3786,7 +3786,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -3795,10 +3795,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -3837,10 +3837,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1800628200",
+        "id": "enrichment-primary-1800628200",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -3889,7 +3889,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -3917,7 +3917,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -3958,17 +3958,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -3981,7 +3981,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -4019,10 +4019,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1801751400",
+        "id": "enrichment-primary-1801751400",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -4071,7 +4071,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -4099,7 +4099,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -4140,17 +4140,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -4166,7 +4166,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -4175,10 +4175,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -4217,10 +4217,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1801837800",
+        "id": "enrichment-primary-1801837800",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -4269,7 +4269,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -4297,7 +4297,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -4338,17 +4338,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -4361,7 +4361,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -4399,10 +4399,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1802356200",
+        "id": "enrichment-primary-1802356200",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -4451,7 +4451,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -4479,7 +4479,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -4520,17 +4520,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -4546,7 +4546,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -4555,10 +4555,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -4597,10 +4597,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1802442600",
+        "id": "enrichment-primary-1802442600",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -4649,7 +4649,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -4677,7 +4677,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -4718,17 +4718,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -4741,7 +4741,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -4779,10 +4779,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1804170600",
+        "id": "enrichment-primary-1804170600",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -4831,7 +4831,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -4859,7 +4859,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -4900,17 +4900,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -4926,7 +4926,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -4935,10 +4935,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -4977,10 +4977,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1804257000",
+        "id": "enrichment-primary-1804257000",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -5029,7 +5029,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -5057,7 +5057,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -5098,17 +5098,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -5124,7 +5124,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -5133,10 +5133,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -5175,10 +5175,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1805895000",
+        "id": "enrichment-primary-1805895000",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -5227,7 +5227,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -5255,7 +5255,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -5296,17 +5296,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -5319,7 +5319,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -5357,10 +5357,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1805981400",
+        "id": "enrichment-primary-1805981400",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -5409,7 +5409,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -5437,7 +5437,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -5478,17 +5478,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -5501,7 +5501,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -5539,10 +5539,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1807191000",
+        "id": "enrichment-primary-1807191000",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -5591,7 +5591,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -5619,7 +5619,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -5660,17 +5660,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -5686,7 +5686,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -5695,10 +5695,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -5737,10 +5737,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1807277400",
+        "id": "enrichment-primary-1807277400",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -5789,7 +5789,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -5817,7 +5817,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -5858,17 +5858,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -5881,7 +5881,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -5919,10 +5919,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1809005400",
+        "id": "enrichment-primary-1809005400",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -5971,7 +5971,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -5999,7 +5999,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -6040,17 +6040,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -6066,7 +6066,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -6075,10 +6075,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -6117,10 +6117,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1809091800",
+        "id": "enrichment-primary-1809091800",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -6169,7 +6169,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -6197,7 +6197,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -6238,17 +6238,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -6261,7 +6261,7 @@
         "id": "departure-tuth",
         "symbol": "person.fill",
         "time": "15:30",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           3,
           5
@@ -6299,10 +6299,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1809610200",
+        "id": "enrichment-primary-1809610200",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -6351,7 +6351,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -6379,7 +6379,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -6420,17 +6420,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -6446,7 +6446,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -6455,10 +6455,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -6497,10 +6497,10 @@
       },
       {
         "end": "10:00",
-        "id": "kidzfun-primary-1809696600",
+        "id": "enrichment-primary-1809696600",
         "room": "",
         "start": "09:30",
-        "title": "Kidzfun"
+        "title": "Enrichment"
       },
       {
         "end": "10:15",
@@ -6549,7 +6549,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -6577,7 +6577,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -6618,17 +6618,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   },
@@ -6644,7 +6644,7 @@
         "id": "departure-mwf",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Ms. Christine Leaves",
+        "title": "Teacher A Leaves",
         "weekdays": [
           2,
           4,
@@ -6653,10 +6653,10 @@
       },
       {
         "category": "staff",
-        "id": "judy-arrives",
+        "id": "staff-d-arrives",
         "symbol": "person.fill",
         "time": "15:00",
-        "title": "Judy Arrives",
+        "title": "Teacher D Arrives",
         "weekdays": [
           2,
           4,
@@ -6747,7 +6747,7 @@
         "id": "personal-lunch",
         "room": "",
         "start": "11:30",
-        "title": "Ms. Christine Lunch"
+        "title": "Teacher A Lunch"
       },
       {
         "end": "12:30",
@@ -6775,7 +6775,7 @@
         "id": "personal-prep",
         "room": "",
         "start": "13:00",
-        "title": "Ms. Christine Prep"
+        "title": "Teacher A Prep"
       },
       {
         "end": "13:40",
@@ -6816,17 +6816,17 @@
     "staff": [
       {
         "end": "12:30",
-        "id": "donna-lunch",
+        "id": "colleague-b-lunch",
         "room": "",
         "start": "12:00",
-        "title": "Ms. Donna Lunch"
+        "title": "Teacher B Lunch"
       },
       {
         "end": "14:00",
-        "id": "emma-lunch",
+        "id": "colleague-c-lunch",
         "room": "",
         "start": "13:30",
-        "title": "Ms. Emma Lunch"
+        "title": "Teacher C Lunch"
       }
     ]
   }

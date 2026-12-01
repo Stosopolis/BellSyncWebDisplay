@@ -8,7 +8,7 @@ const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),'utf8'));
 const school=read('../public/builtins/wmhs/schedule.json'),calendar=read('../public/builtins/wmhs/calendar.json');
 const enabled=c=>core.normalize({...c,preferences:{...c.preferences,schoolDayProgress:true,schoolYearProgress:true}});
 const wmhs=enabled(builtInConfiguration('wmhs',school,calendar));
-const portable=enabled(profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/canterbury-room2-v2.json')))[0]);
+const portable=enabled(profiles.nativeConfigurations(profiles.inspectNativeImport(read('./fixtures/synthetic-preschool-v2.json')))[0]);
 const at=(c,key,time)=>core.zonedTimestamp(key,time,c.school.timeZone);
 const progress=(c,key,time)=>core.schoolProgress(c,key,at(c,key,time));
 const copy=structuredClone;
@@ -42,7 +42,7 @@ test('normal weekends and closures hide day progress; authoritative weekends qua
 });
 test('unavailable and unconfirmed source timing hide day progress',()=>{
  const c=copy(wmhs);c.calendar.days['2026-10-05']={day:2,schedule:'delayed'};assert.equal(progress(c,'2026-10-05','09:00').day,null);
- const p=copy(portable);p.portable.shared.schoolDefinitionSnapshot.scheduleTemplates.find(t=>t.id==='room-2-kidzfun').unconfirmedEndFrom='2026-10-01';
+ const p=copy(portable);p.portable.shared.schoolDefinitionSnapshot.scheduleTemplates.find(t=>t.id==='room-example-enrichment').unconfirmedEndFrom='2026-10-01';
  assert.equal(progress(p,'2026-10-01','09:00').day,null);
 });
 test('year totals reuse calendar classification including modified days and explicit weekends',()=>{
@@ -65,7 +65,7 @@ test('unavailable today never contributes an invented completion',()=>{
 test('portable explicit calendar totals exclude closures and include all dated specials',()=>{
  const d=portable.portable.shared.schoolDefinitionSnapshot,keys=Object.keys(d.calendarExceptions).filter(key=>core.schoolDay(portable,key));
  assert.equal(progress(portable,'2026-10-01','09:00').year.total,keys.length);
- assert.equal(keys.filter(key=>d.calendarExceptions[key].templateID==='room-2-kidzfun').length,32);
+ assert.equal(keys.filter(key=>d.calendarExceptions[key].templateID==='room-example-enrichment').length,32);
 });
 test('unbounded manual and repeating snapshot calendars hide year progress',()=>{
  const manual=enabled(core.normalize(read('../public/samples/classroom-demo.json')));assert.equal(progress(manual,'2026-10-05','09:00').year,null);

@@ -56,7 +56,9 @@ All preferences are local to this browser.
 
 The live site is [display.bellsync.app](https://display.bellsync.app/). The existing
 Vercel project `bellsync-web-display` in `class-forge-s-projects` deploys this
-repository's `main` branch. There is no local build step. Do not publish this site
+repository's `main` branch. Deployment runs a dependency-free static-file packaging step with an explicit
+runtime allowlist; only `dist/` is served. Tests, documentation and source
+extracts are excluded. No application compilation is needed. Do not publish this site
 through GitHub Pages or create another hosting project.
 
 See [Bell View and Classroom View release notes](docs/agenda-release.md) for the
@@ -187,13 +189,13 @@ interval stays blank, and dates outside the supplied year are not invented.
 
 To refresh the assets from reviewed native definitions, copy the fixture driver
 to a temporary `main.swift`, then compile it with the same native source inputs
-as the Canterbury fixture: ScheduleEngine, BellSyncConfiguration,
+used by native tests: ScheduleEngine, BellSyncConfiguration,
 BellSyncSchoolDefinition, SchoolCalendarCorrections, AssignmentDraft, and
 FaceVariant (`-D DEBUG`). Run the resulting exporter with the output directory
 `public/builtins/doyle` and parity output file
 `tests/fixtures/doyle-native-days.json`. Native files are read only. Run
 `node tests/doyle.mjs` and all existing suites before publishing refreshed data.
-There is no production build step: this project serves its static modules/assets.
+Production packaging copies only reviewed runtime modules/assets to `dist/`.
 
 Live dashboard updates keep the header and BellSync branding image mounted.
 Only clock/date/fullscreen text and dynamic cards update; the schedule scroller
