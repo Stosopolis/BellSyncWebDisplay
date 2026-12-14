@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const destination = path.join(root, 'dist');
 const runtime = [
+  'quick-timer-school.mjs', 'quick-timer.mjs', 'quick-timer-model.mjs', 'quick-timer.css',
   'index.html', 'app.js', 'styles.css', 'display-core.mjs', 'native-v2.mjs',
   'portable-snapshot.mjs', 'profile-store.mjs', 'schedule-presentation.mjs',
   'school-setup.mjs', 'timing-overrides.mjs', 'wshs-source.mjs', 'wshs.mjs',

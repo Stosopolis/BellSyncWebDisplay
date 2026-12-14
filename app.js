@@ -40,12 +40,12 @@ function bindScheduleMenu() {
   const toggle=document.querySelector('#schedule-toggle'),menu=document.querySelector('#schedule-menu');
   const items=['edit','change','export','bell-timing','timing','support','remove'].map(id=>document.querySelector(`#${id}`));
   const open=()=>{scheduleMenuOpen=true;menu.removeAttribute('hidden');toggle.setAttribute('aria-expanded','true');};
-  toggle.onclick=()=>{if(scheduleMenuOpen)closeScheduleMenu();else{open();items[0].focus();}};
-  toggle.onkeydown=event=>{if(['ArrowDown','ArrowUp'].includes(event.key)){event.preventDefault();open();items[event.key==='ArrowUp'?items.length-1:0].focus();}};
+  toggle.onclick=()=>{if(scheduleMenuOpen)closeScheduleMenu();else{open();items.find(item=>!item.disabled)?.focus();}};
+  toggle.onkeydown=event=>{if(['ArrowDown','ArrowUp'].includes(event.key)){event.preventDefault();open();const enabled=items.filter(item=>!item.disabled);enabled[event.key==='ArrowUp'?enabled.length-1:0]?.focus();}};
   items.forEach((item,index)=>{
     item.onkeydown=event=>{
       if(['ArrowDown','ArrowUp','Home','End'].includes(event.key)) {
-        event.preventDefault();items[event.key==='Home'?0:event.key==='End'?items.length-1:(index+(event.key==='ArrowDown'?1:items.length-1))%items.length].focus();
+        event.preventDefault();const enabled=items.filter(item=>!item.disabled),position=enabled.indexOf(item);enabled[event.key==='Home'?0:event.key==='End'?enabled.length-1:(position+(event.key==='ArrowDown'?1:enabled.length-1))%enabled.length]?.focus();
       } else if(event.key==='Tab') closeScheduleMenu(true);
     };
   });
@@ -443,6 +443,7 @@ function mountAgendaToolbar(host, switcher) {
   }
   const customize = document.createElement('button');
   customize.type = 'button';
+  customize.dataset.customize = 'true';
   customize.textContent = 'Customize Schedule';
   customize.onclick = () => { closeScheduleMenu(); editActiveSchedule(); };
   const release = () => {
@@ -1019,3 +1020,11 @@ if ((agendaLocalHost || location.hostname === 'display.bellsync.app') &&
     })
     .catch(error => console.warn('Classroom preview unavailable:', error.message));
 }
+
+// Quick Timer consumes the same live resolver, never the browsed lesson date.
+document.addEventListener('bellsync:timer-context', event => {
+  const now = Date.now();
+  event.detail(config ? { snapshot: scheduleSnapshot(config, now), now,
+    preferences: config.preferences, accent: accent(),
+    lunchUnresolved: unresolvedLunchAssignments(config).length > 0 } : null);
+});

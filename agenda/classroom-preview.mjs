@@ -323,6 +323,7 @@ export function mountClassroomPreview({ getContext, actions }) {
   }
   function setMode(mode) {
     const focused = document.activeElement;
+    document.dispatchEvent(new CustomEvent('bellsync:view', { detail: mode }));
     classroom = mode === 'classroom';
     normal.hidden = classroom;
     screen.hidden = !classroom;
@@ -333,13 +334,23 @@ export function mountClassroomPreview({ getContext, actions }) {
   function update() {
     context = getContext();
     reconcileRun();
+    if (!releaseToolbar) {
+      releaseToolbar = actions.mountToolbar(header.querySelector('[data-header-toolbar]'), switcher);
+      header.hidden = false;
+      page.classList.add('agenda-toolbar-enabled');
+    }
+    const hasSchool = Boolean(context?.configuration);
+    for (const button of header.querySelectorAll('#edit,#export,#bell-timing,#timing,#remove,#settings,[data-customize]')) button.disabled = !hasSchool;
+    switcher.querySelector('[data-mode="classroom"]').disabled = !context?.profileID || context.profileID === 'demo';
     if (!context?.profileID || context.profileID === 'demo') {
       editor?.close();
-      releaseHeader();
+      header.querySelector('[data-header-profile]').textContent = context?.configuration?.profileName || 'BellSync';
+      header.querySelector('[data-header-school]').textContent = context?.configuration?.school?.displayName || 'Choose a school anytime';
+      measureHeader();
       durationDraft = null;
       classroom = false;
       for (const button of switcher.querySelectorAll('[data-mode]')) {
-        button.setAttribute('aria-pressed', String(button.dataset.mode === 'normal'));
+        button.setAttribute('aria-pressed', String(button.dataset.mode === 'normal' && !page.classList.contains('quick-timer-active')));
       }
       screen.hidden = true;
       normal.hidden = false;
